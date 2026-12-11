@@ -67,6 +67,13 @@ Built with **Next.js**, **React**, **TypeScript**, and **Gemini** — handles li
 
 🔗 [Live Demo](https://sayless.nyc/) · [GitHub Repo](https://github.com/Shah-king/SayLess)
 
+### 🌿 [Ingredia](https://ingredia.studio/)
+> Ingredia helps users understand product labels by scanning ingredients, matching them against an ingredient encyclopedia, and highlighting flags based on personal preferences.
+
+Full-stack application built with **Next.js, React, TypeScript, Prisma, and PostgreSQL** — featuring **OCR-powered label scanning**, ingredient profiles, personalized preference flags, capture history, and favorites.
+
+🔗 [GitHub Repo](https://github.com/Shah-king/Ingredia)
+
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
@@ -74,13 +81,6 @@ Built with **Next.js**, **React**, **TypeScript**, and **Gemini** — handles li
 ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=google&logoColor=white)
 
 ---
-
-### 🌿 [Ingredia](https://github.com/VicChen199/Ingredia)
-> Ingredia helps users understand product labels by scanning ingredients, matching them against an ingredient encyclopedia, and highlighting flags based on personal preferences.
-
-Full-stack application built with **Next.js, React, TypeScript, Prisma, and PostgreSQL** — featuring **OCR-powered label scanning**, ingredient profiles, personalized preference flags, capture history, and favorites.
-
-🔗 [GitHub Repo](https://github.com/VicChen199/Ingredia)
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
