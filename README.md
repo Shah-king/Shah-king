@@ -75,13 +75,12 @@ Built with **Next.js**, **React**, **TypeScript**, and **Gemini** — handles li
 
 ---
 
-### 🏋️ [AdGen-AI](https://github.com/Shah-king/AdGen-AI)
-> AdGen-AI is an AI-powered advertising platform that helps businesses create compelling ad copy and optimize their marketing campaigns.
+### 🌿 [Ingredia](https://github.com/VicChen199/Ingredia)
+> Ingredia helps users understand product labels by scanning ingredients, matching them against an ingredient encyclopedia, and highlighting flags based on personal preferences.
 
-Full-stack RESTful API with **React(Typescript)**, **Supabase**, and **Vercel** — enabling users to generate marketing-ready visuals in seconds instead of manual design workflows using **Tailwind CSS + shadcn/ui**.
+Full-stack application built with **Next.js, React, TypeScript, Prisma, and PostgreSQL** — featuring **OCR-powered label scanning**, ingredient profiles, personalized preference flags, capture history, and favorites.
 
-🔗 [Live Demo](https://creative-click-generator.vercel.app/) · [GitHub Repo](https://github.com/Shah-king/AdGen-AI)
-
+🔗 [GitHub Repo](https://github.com/VicChen199/Ingredia)
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
