@@ -25,6 +25,13 @@ I'm a software engineer who loves turning ideas into clean, working products —
 
 ## Featured Projects
 
+### 🌿 [Ingredia](https://ingredia.studio/)
+> Ingredia helps users understand product labels by scanning ingredients, matching them against an ingredient encyclopedia, and highlighting flags based on personal preferences.
+
+Full-stack application built with **Next.js, React, TypeScript, Prisma, and PostgreSQL** — featuring **OCR-powered label scanning**, ingredient profiles, personalized preference flags, capture history, and favorites.
+
+🔗 [GitHub Repo](https://github.com/Shah-king/Ingredia)
+
 ### 🛡️ [TrustLayer](#)
 
 > An AI-powered scam protection platform that helps vulnerable communities detect, understand, and share scam warnings before people get tricked.
@@ -66,14 +73,6 @@ Built with **Python**, **Streamlit**, and **Google Gemini** — this system impl
 Built with **Next.js**, **React**, **TypeScript**, and **Gemini** — handles live audio synthesis and voice cloning in the browser.
 
 🔗 [Live Demo](https://sayless.nyc/) · [GitHub Repo](https://github.com/Shah-king/SayLess)
-
-### 🌿 [Ingredia](https://ingredia.studio/)
-> Ingredia helps users understand product labels by scanning ingredients, matching them against an ingredient encyclopedia, and highlighting flags based on personal preferences.
-
-Full-stack application built with **Next.js, React, TypeScript, Prisma, and PostgreSQL** — featuring **OCR-powered label scanning**, ingredient profiles, personalized preference flags, capture history, and favorites.
-
-🔗 [GitHub Repo](https://github.com/Shah-king/Ingredia)
-
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
